@@ -1,4 +1,4 @@
-# Scientific Paper Classification — 1st Place Kaggle Solution
+# Scientific Paper Classification , 1st Place Kaggle Solution
 
 A multi-source machine-learning solution for classifying scientific papers by research field using abstract text, publication metadata and citation-network information.
 
